@@ -62,14 +62,7 @@ p { margin: 0 0 10px; }
 .pub-authors .me { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--muted); }
 .pub-venue { color: var(--muted); font-style: italic; }
 .pub-links { font-size: 16px; }
-.pub-links a, .pub-links summary { margin-right: 10px; }
-.pub details { display: inline; }
-.pub summary { display: inline; cursor: pointer; color: var(--link); list-style: none; }
-.pub summary::-webkit-details-marker { display: none; }
-.pub summary:hover { text-decoration: underline; }
-.bib { position: relative; margin: 8px 0 0; }
-.bib pre { background: var(--code-bg); border: 1px solid var(--rule); border-radius: 4px; padding: 10px 12px; font-size: 13px; line-height: 1.45; overflow-x: auto; white-space: pre; margin: 0; }
-.bib button { position: absolute; top: 6px; right: 6px; font: inherit; font-size: 12px; background: var(--bg); color: var(--muted); border: 1px solid var(--rule); border-radius: 4px; padding: 1px 8px; cursor: pointer; }
+.pub-links a { margin-right: 10px; }
 
 .site-footer { border-top: 1px solid var(--rule); margin-top: 40px; padding: 18px 0 32px; font-size: 14px; color: var(--muted); }
 .site-footer .wrap { display: flex; justify-content: space-between; }
@@ -88,7 +81,7 @@ p { margin: 0 0 10px; }
 .photo { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; flex: none; }
 .pub { margin: 0 0 18px; }
 .pub-meta { font-size: 16px; color: var(--muted); }
-.pub-meta a, .pub-meta summary { margin-left: 10px; }
+.pub-meta a { margin-left: 10px; }
 .equal-note { font-size: 14px; color: var(--muted); margin-top: 8px; }
 @media (max-width: 520px) {
   .intro { flex-direction: column; align-items: flex-start; gap: 16px; }

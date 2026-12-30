@@ -4,6 +4,6 @@
   <div>
   <div class="pub-title">{{ pub.title }}</div>
   <div class="pub-authors">{% for a in pub.authors %}{% if forloop.first == false %}, {% endif %}{% if a == site.author.name %}<span class="me">{{ a }}</span>{% else %}{{ a }}{% endif %}{% if pub.equal and forloop.index <= pub.equal %}*{% endif %}{% endfor %}</div>
-  <div class="pub-meta"><span class="pub-venue">{{ pub.venue }}</span>{% if pub.pdf %}<a href="{{ pub.pdf }}">pdf</a>{% endif %}{% if pub.code %}<a href="{{ pub.code }}">code</a>{% endif %}{% for l in pub.links %}<a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}{% if pub.bibtex %}<details><summary>bibtex</summary><div class="bib"><button type="button" data-copy-bibtex>Copy</button><pre>{{ pub.bibtex | strip }}</pre></div></details>{% endif %}</div>
+  <div class="pub-meta"><span class="pub-venue">{{ pub.venue }}</span>{% if pub.abs %}<a href="{{ pub.abs }}">abs</a>{% endif %}{% if pub.pdf %}<a href="{{ pub.pdf }}">pdf</a>{% endif %}{% if pub.code %}<a href="{{ pub.code }}">code</a>{% endif %}{% for l in pub.links %}<a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}</div>
   </div>
 </div>
